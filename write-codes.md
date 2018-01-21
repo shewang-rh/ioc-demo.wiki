@@ -7,4 +7,4 @@ First content.
   * write function  
 
 
-`![](hdp1.jpeg)`
+![](/hdp1.jpeg)
