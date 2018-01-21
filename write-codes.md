@@ -1,4 +1,4 @@
-![](./hdp1.jpeg)First content.
+First content.
 
 * how to write java
   * write object 
@@ -7,4 +7,4 @@
   * write function  
 
 
-![](/hdp1.jpeg)
+![](https://github.com/shewang-rh/ioc-demo/hdp1.jpeg)
